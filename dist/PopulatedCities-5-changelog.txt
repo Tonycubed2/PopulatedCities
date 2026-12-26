@@ -1,0 +1,4 @@
+Added a patch for The Great Cities - Minor Cities and Towns, picked automatically in the installer. It fixes the broken navmesh links in Dawnstar, Morthal, Falkreath and Winterhold ("disconnected broken portal edge" warnings) and keeps the inn cellar doors usable by NPCs.
+Removed an unneeded navmesh edit in Morthal.
+The Dawnstar, Morthal and Drunken Huntsman navmeshes now include the Unofficial Patch (USSEP) corrections instead of undoing them.
+Removed 9 leftover navmesh index entries that overwrote other mods' data.
